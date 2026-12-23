@@ -1,0 +1,95 @@
+@font-face{font-family:Pen;src:url(script.woff2)}
+*{box-sizing:border-box}
+body{margin:0;background:#100f0e;color:#eeeae0;font:15px Arial,"Microsoft JhengHei",sans-serif;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;background:url(grain.svg);opacity:.29;z-index:10}
+a,button{color:inherit;text-decoration:none;cursor:pointer}
+button{background:none;font:inherit;border:none;padding:0}
+header,nav,.brand,footer,.open,#list button{display:flex;align-items:center}
+header{justify-content:space-between;margin:0 5%;height:90px;border-bottom:1px solid #ffffff35}
+.brand{font:39px Pen;gap:17px}.brand span{font:15px Arial;letter-spacing:4px}
+nav{gap:clamp(20px,4vw,75px)}nav a,.ig{padding:8px 0;font-size:14px}nav a{color:#bbb6ad;border-bottom:1px solid transparent}nav a:hover,.active{color:white;border-color:currentColor}
+.ig{text-align:right;width:130px}
+main{display:grid;place-items:center;color:#26231e;padding:55px 0 24px}
+section{width:min(78vw,1240px,128svh);container-type:inline-size;animation:appear .55s ease-out}
+@keyframes appear{from{opacity:0;transform:translateY(16px) rotate(-1deg)}}
+.folder,.paper,.book{position:relative;background:#d2c9b9 url(grain.svg);box-shadow:0 22px 42px #0008,inset 0 1px 1px #fff9;border-radius:1cqw;height:54cqw}
+.tab{position:absolute;right:0;top:-5.3cqw;width:33%;height:6cqw;background:inherit;clip-path:polygon(0 100%,3% 91%,8% 13%,10% 3%,12% 0,92% 0,94% 3%,96% 13%,100% 95%,100% 100%);font:1.6cqw/5.8cqw Georgia;text-align:center;letter-spacing:.04em;color:#645f56;text-shadow:0 1px white}
+.sheet,.photo,.vellum,.open,.photo svg,.by,h1,strong{position:absolute}
+.sheet,.photo,figure,.paper,.book,dialog{background:#f6f2e9 url(grain.svg)}
+.sheet,.photo,figure,.vellum{box-shadow:0 0 2px #28211670,2px 5px 12px #30231232}
+.sheet{top:5%;left:13%;width:82%;height:85%;transform:rotate(2deg);font:1.27cqw Arial;padding:2.5cqw}
+.photo{width:25%;right:3.8%;top:6%;padding:1cqw 1cqw .5cqw;transform:rotate(6deg);text-align:center;transition:.4s}
+.photo:hover{transform:rotate(3deg) translateY(-1cqw)}
+.photo img{width:100%;display:block;height:27cqw;object-fit:cover;object-position:top;filter:grayscale(1) contrast(1.13)}
+.photo em{font:2.7cqw/1.7 Pen}
+.photo svg{right:-5cqw;top:1.8cqw;width:13cqw;transform:rotate(-12deg);filter:drop-shadow(0 2px 1px #0006)}
+.vellum{left:3.5%;bottom:4%;height:76%;width:70%;background:linear-gradient(115deg,#efebe4bb,#dedbd5a8),url(grain.svg);border:1px solid #ffffff60;backdrop-filter:blur(2px)}
+h1{margin:0;font:normal 17.3cqw/1 Pen;left:6%;top:17%;color:#56524e;transform:rotate(-4deg)}
+strong{right:10%;top:59%;font:4.8cqw Georgia;letter-spacing:-.07em}
+.by{bottom:7%;left:5%;font-size:1.6cqw;letter-spacing:.18em}.by span{font:1.55cqw Georgia;letter-spacing:.02em;margin-left:1cqw}
+.open{right:4%;bottom:6%;font-size:1.45cqw;gap:1.5cqw;letter-spacing:.12em}
+i{font:3cqw/5.6cqw Arial;width:5.6cqw;text-align:center;background:#23211e;color:white;border-radius:50%;transition:.3s}.open:hover i{transform:rotate(45deg)}
+footer{gap:24px;justify-content:center;padding:10px 0 24px}footer span{font:13px monospace;white-space:pre}footer button{font:26px Georgia;width:45px}button:hover,.next:hover,.ig:hover{opacity:.65}
+.book,.paper{height:auto;min-height:52cqw;border-radius:2px}
+.book{display:grid;grid-template-columns:1fr 1fr}
+.left,article{padding:4cqw;position:relative}
+.left{background:linear-gradient(90deg,transparent 93%,#0002);border-right:2px solid #645f56;text-align:center}
+.left:after{content:"";position:absolute;right:-3cqw;width:6cqw;top:18%;height:1cqw;border-radius:1em;background:linear-gradient(#333,#fff,#666,#111);box-shadow:0 3px 4px #0006,0 16cqw #8a857c,0 32cqw #8a857c}
+h2{font:normal 10cqw/1.1 Pen;margin:0;color:#595551}
+figure{margin:1cqw auto;width:55%;padding:1cqw;transform:rotate(-5deg);font:2.4cqw Pen}figure img{width:100%;filter:grayscale(1)}
+small{font:12px monospace;letter-spacing:.12em}h3{font:normal clamp(26px,3cqw,46px) Georgia;margin:1em 0 .35em}
+p{line-height:1.95;font-size:clamp(15px,1.45cqw,19px)}.skills{margin-top:4px;font-family:Georgia}
+.next{display:block;text-align:right;margin-top:2em}
+.paper{padding:4cqw 8cqw}.paper h2{margin:1.5cqw 0}
+#list button{width:100%;border-top:1px solid #877f73;padding:2cqw 0;gap:3cqw;font-size:clamp(17px,2cqw,30px);transition:.25s}
+#list button:hover{padding-left:1cqw}#list em{margin-left:auto;font:italic .9em Georgia}
+.contact{text-align:center;padding-top:9cqw}.contact h2{font-size:14cqw}.handle{font:italic clamp(25px,3cqw,42px) Georgia;border-bottom:1px solid}
+dialog{width:min(90%,860px);padding:4vw;border:none;color:#24201a}dialog::backdrop{background:#000a}form{float:right;font-size:32px}dialog img{width:100%}
+@media(max-width:760px){
+header{height:auto;flex-wrap:wrap;padding:14px 0 8px}nav{order:3;width:100%;justify-content:space-between}section{width:90vw}main{padding:45px 0 20px}
+.folder{height:120cqw}.tab{width:54%;height:10cqw;top:-9cqw;font:3cqw/10cqw Georgia}
+.sheet{left:7%;width:86%;font-size:2.6cqw;padding:4cqw}.photo{width:43%;top:12%;right:7%;padding:2cqw}.photo img{height:49cqw}.photo em{font-size:4cqw}.photo svg{width:20cqw}
+.vellum{height:45%;bottom:14%;width:93%}h1{font-size:23cqw}strong{font-size:7cqw}.by,.by span,.open{font-size:3.5cqw}.open{bottom:2%;gap:4cqw}i{width:10cqw;font:5cqw/10cqw Arial}
+.book{display:block}.left{background:none;border:none}.left:after{display:none}figure{width:40%;font-size:5cqw}article,.paper{padding:7cqw}h2{font-size:16cqw}.paper h2{margin:6cqw 0}#list button{padding:5cqw 0;display:grid;grid-template-columns:auto 1fr auto;text-align:left}#list em{grid-column:2;grid-row:2;margin:0}#list span{font-size:4.5cqw}.contact{padding:18cqw 6cqw}.contact h2{font-size:21cqw}
+}
+@media(prefers-reduced-motion:reduce){section{animation:none}}
+dialog{width:min(94vw,1350px);padding:0;max-height:94svh}
+dialog form{position:sticky;top:0;height:0;z-index:2;float:none;text-align:right}
+dialog form button{width:46px;height:46px;background:#f6f2e9}
+#details{display:grid;grid-template-columns:66% 34%}
+.plate{background:#dfdad1 url(grain.svg);padding:3vw;display:grid;place-items:center;min-width:0}
+.art{display:block;max-width:100%;min-width:0}
+
+.art img{display:block;width:auto;max-width:100%;max-height:72svh;box-shadow:1px 4px 14px #35291c30}
+.orange img{width:min(55vw,68svh);aspect-ratio:1;object-fit:cover}
+aside{padding:64px 3vw 3vw;align-self:center}
+aside p{font-size:16px}
+.pager{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #aaa298;margin-top:3vw;padding-top:1vw;font-size:26px}
+.pager button{padding:8px}
+.empty #details{display:block}
+.empty{width:420px}.empty .plate,.empty .pager{display:none}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:760px){
+#details{display:block}.plate{padding:36px 16px 16px}.art img{max-height:48svh}.orange img{width:min(78vw,46svh)}
+aside{padding:24px}aside h3{margin-top:10px}aside p{font-size:15px;line-height:1.6}.empty aside{padding-top:52px}
+}
+.credit{font-size:14px;color:#645f56;margin:0 0 1.5em;line-height:1.6}
+/* Vertical portfolio */
+html{--head:90px;scroll-padding-top:var(--head);scroll-padding-bottom:48px;scroll-snap-type:y proximity;scroll-behavior:smooth}
+body{display:block;padding-bottom:48px}
+header,footer{background:#100f0e;z-index:5}
+header{position:sticky;top:0;margin:0;padding-inline:5%}
+footer{position:fixed;inset:auto 0 0;height:48px;padding:0}
+main{display:block;padding:0}
+section{display:flex;flex-direction:column;justify-content:center;min-height:calc(100svh - var(--head) - 48px);margin:auto;padding:24px 0;scroll-snap-align:start}
+#home{padding-top:calc(24px + min(4.2vw,66px))}
+@media(min-width:761px){#home{width:min(78vw,1240px,max(600px,calc((100svh - var(--head) - 100px)*1.68)))}}
+@media(max-width:760px){#home{padding-top:calc(24px + 9vw)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;scroll-snap-type:none}}
+.art{cursor:zoom-in}
+.art:hover{opacity:1}
+.large #details{display:block}
+.large .plate{padding:0}
+.large .art{cursor:zoom-out;width:100%}
+.large .art img{width:100%;max-height:none}
+.large aside{padding:24px}
